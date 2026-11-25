@@ -6,8 +6,8 @@ Writes one office-life joke, one line, to /output/entry.txt.
 
 import os
 
-LINE = "My calendar blocked an hour for focus time, then invited twelve people to watch me focus."
-# 89 characters: inside the 1-200 gate. Deterministic: same line every run.
+LINE = "Our boss installed a happiness dashboard in the break room, and the coffee machine is the only one smiling."
+# 107 characters: inside the 1-200 gate. Deterministic: same line every run.
 
 
 def main():
